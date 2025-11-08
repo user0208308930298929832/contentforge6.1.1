@@ -1,0 +1,51 @@
+
+<style>
+:root{
+  --bg: #F9FAFB;
+  --panel:#FFFFFF;
+  --muted:#EDEEEF;
+  --muted2:#D9DBDF;
+  --border:#E6E8EB;
+  --text:#111827;
+  --text2:#5F6368;
+  --accent:#007AFF;
+  --shadow: 0 8px 24px rgba(0,0,0,.06);
+  --radius: 16px;
+}
+html, body, .stApp { background: var(--bg) !important; color: var(--text) !important; }
+[data-testid="stSidebar"]{
+  background: var(--panel) !important; box-shadow: var(--shadow); border-right: 1px solid var(--border);
+}
+h1,h2,h3,h4,h5,h6, p, span, label, small { color: var(--text) !important; }
+.stCaption, .stMarkdown p { color: var(--text2) !important; }
+/* Buttons */
+.stButton>button{
+  background: var(--accent) !important; color: #fff !important; border: none !important;
+  border-radius: 12px; padding: 10px 16px; font-weight: 600;
+  box-shadow: 0 6px 14px rgba(0,122,255,.18); transition: transform .15s ease, box-shadow .2s ease;
+}
+.stButton>button:hover{ transform: translateY(-1px); box-shadow: 0 10px 20px rgba(0,122,255,.25); }
+/* Inputs with darker bg and WHITE text inside */
+input, textarea, .stTextInput input, .stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] > div, .stNumberInput input {
+  background: var(--muted2) !important; border: 1px solid #C9CCD1 !important;
+  border-radius: var(--radius) !important; box-shadow: none !important; color: #FFFFFF !important;
+}
+/* Placeholder/labels readable */
+.stTextInput label, .stTextArea label, .stSelectbox label, .stNumberInput label{
+  color: var(--text2) !important;
+}
+/* Cards */
+.cf-card{
+  background: var(--panel); border:1px solid var(--border); border-radius: var(--radius);
+  padding: 16px 18px; box-shadow: var(--shadow); margin: 10px 0;
+}
+.cf-title{ font-weight:700; font-size:16px; margin:0 0 6px; display:flex; align-items:center; gap:8px;}
+.cf-chip{ display:inline-block; background:#F0F7FF; color:#0A66FF; padding:3px 10px; border-radius:999px; font-size:12px;}
+.cf-badge{ display:inline-flex; align-items:center; gap:6px; background:#FFEFD6; color:#B26B00; padding:2px 8px; border-radius:999px; font-size:12px; font-weight:600;}
+.cf-divider{ border-top:1px solid var(--border); margin:12px 0; }
+.cf-kpi{ display:flex; gap:12px; flex-wrap:wrap; margin-top:6px; }
+.cf-tag{ display:inline-block; background:#EAF3FF; color:#0A66FF; padding:2px 8px; border-radius:10px; font-size:12px; margin-right:6px;}
+/* Calendar hint */
+.cf-hint{ font-size:12px; color: var(--text2); }
+</style>
